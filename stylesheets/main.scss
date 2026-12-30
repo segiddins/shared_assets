@@ -25,20 +25,14 @@
     }
     .contact {
         text-align: center;
-        .street:after {
-            content: $separator;
-        }
         .city:after {
             content: ', ';
         }
         .state:after {
-            content: ' ';
-        }
-        .zip:after {
             content: '\a';
             white-space: pre;
         }
-        .phone:after, .email:after {
+        .email:after {
             content: $separator;
         }
     }
